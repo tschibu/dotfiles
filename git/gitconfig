@@ -26,3 +26,6 @@
 
 [includeIf "gitdir:~/dotfiles-swisscom/"]
   path = ~/dotfiles/git/gitconfig-swisscom
+
+[gpg]
+  program = /opt/homebrew/bin/gpg
