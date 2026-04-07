@@ -1,3 +1,6 @@
+# Kiro CLI pre block. Keep at the top of this file.
+[[ -f "${HOME}/Library/Application Support/kiro-cli/shell/zshrc.pre.zsh" ]] && builtin source "${HOME}/Library/Application Support/kiro-cli/shell/zshrc.pre.zsh"
+
 # If you come from bash you might have to change your $PATH.
 export PATH=$HOME/bin:/usr/local/bin:$HOME/Library/Python/3.9/bin:$PATH
 
@@ -75,16 +78,16 @@ plugins=(
 
   # look & feel
   # zsh-syntax-highlighting
-  zsh-completions
-  zsh-autosuggestions
-  zsh-syntax-highlighting
+  # zsh-completions
+  # zsh-autosuggestions
+  # zsh-syntax-highlighting
 
   # tools
   git
   vi-mode
 
   # kubernetes
-  kubectl
+#  kubectl
 
   # coding
   python
@@ -165,13 +168,12 @@ export XDG_CONFIG_HOME="$HOME"/.config
 # set proxy variables
 swisscom-proxy-load
 
-# The runtime to run kpt functions
+# Set the runtime to run kpt functions using podman (backwards compatibility)
 export KPT_FN_RUNTIME=podman
+export KRM_FN_RUNTIMETIME=podman
+export KRM_FN_RUNTIME=podman
 
 [ -f ~/.resh/shellrc ] && source ~/.resh/shellrc # this line was added by RESH
-
-# eval copilot cli for zsh
-eval "$(gh copilot alias -- zsh)"
 
 # Set the GPG_TTY to be the same as the TTY, either via the env var
 # or via the tty command.
@@ -180,3 +182,9 @@ if [ -n "$TTY" ]; then
 else
   export GPG_TTY="$TTY"
 fi
+
+# set PATH for user-installed binaries
+export PATH="$HOME/.local/bin:$PATH"
+
+# Kiro CLI post block. Keep at the bottom of this file.
+[[ -f "${HOME}/Library/Application Support/kiro-cli/shell/zshrc.post.zsh" ]] && builtin source "${HOME}/Library/Application Support/kiro-cli/shell/zshrc.post.zsh"
