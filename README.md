@@ -37,6 +37,7 @@ ln -sf ~/dotfiles/oh-my-zsh/private.zsh ${ZSH_CUSTOM:-${ZSH:-~/.oh-my-zsh}/custo
 ln -sf ~/dotfiles/pip/pip.conf ~/.pip/pip.conf
 ln -sf ~/dotfiles/vimrc ~/.vimrc
 ln -sf ~/dotfiles/karabiner/assets/complex_modifications ~/.config/karabiner/assets/complex_modifications
+ln -sf ~/dotfiles/karabiner/karabiner.json ~/.config/karabiner/karabiner.json
 mkdir -p $HOME/.config
 ln -sf ~/dotfiles/neovim $HOME/.config/nvim
 ln -sf ~/dotfiles/tmux/tmux.conf ~/.tmux.conf
