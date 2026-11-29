@@ -22,5 +22,51 @@
     "workbench.colorTheme": "Cobalt2",
     "workbench.editor.empty.hint": "hidden",
     "workbench.iconTheme": "vscode-icons",
-    "workbench.startupEditor": "newUntitledFile"
+    "workbench.startupEditor": "newUntitledFile",
+    "docker.extension.enableComposeLanguageServer": false,
+    "github.copilot.enable": {
+      "*": true,
+      "plaintext": false,
+      "markdown": true,
+      "scminput": false,
+    },
+    "workbench.externalBrowser": "chrome",
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "makefile.configureOnOpen": true,
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
+    "editor.minimap.enabled": false,
+    "editor.fontVariations": false,
+    "[dockercompose]": {
+      "editor.insertSpaces": true,
+      "editor.tabSize": 2,
+      "editor.autoIndent": "advanced",
+      "editor.quickSuggestions": {
+        "other": true,
+        "comments": false,
+        "strings": true,
+      },
+      "editor.defaultFormatter": "redhat.vscode-yaml",
+    },
+    "[github-actions-workflow]": {
+      "editor.defaultFormatter": "redhat.vscode-yaml",
+    },
+    "python.defaultInterpreterPath": "/opt/homebrew/bin/python3",
+    "ansible-vault-encryption.passwordFile": "~/.vault-password-bop",
+    "accessibility.signals.lineHasError": {
+      "sound": "off",
+      "announcement": "off"
+    },
+    "accessibility.signals.codeActionTriggered": {
+      "sound": "auto",
+      "announcement": "off"
+    },
+    "accessibility.signals.voiceRecordingStarted": {
+      "sound": "auto"
+    },
+    "accessibility.signals.positionHasError": {
+      "sound": "off",
+      "announcement": "auto"
+    },
+    "editor.accessibilitySupport": "off",
+    "chat.viewSessions.orientation": "stacked"
 }
