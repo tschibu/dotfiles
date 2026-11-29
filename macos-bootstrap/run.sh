@@ -93,7 +93,6 @@ brew-install neovim
 brew-install nmap
 brew-install node
 brew-install openshift-cli
-brew-install pake
 brew-install pinentry-mac
 brew-install pre-commit
 brew-install skopeo
