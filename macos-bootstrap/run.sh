@@ -74,7 +74,6 @@ brew-install ansible
 brew-install argocd
 brew-install awscli
 brew-install bat
-brew-install cloudfoundry/tap/cf-cli@8
 brew-install derailed/k9s/k9s
 brew-install dos2unix
 brew-install ffmpeg
@@ -130,6 +129,7 @@ brew-cask-install discord
 brew-cask-install firefox
 # brew-cask-install brave-browser # optionally
 brew-cask-install google-earth-pro
+brew-cask-install github-copilot-app
 brew-cask-install iterm2
 brew-cask-install itsycal
 brew-cask-install jabra-direct
