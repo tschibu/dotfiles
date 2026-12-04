@@ -120,8 +120,8 @@ brew-cask-install arc
 brew-cask-install boop
 brew-cask-install brave-browser
 brew-cask-install bruno
-brew-cask-install chromedriver
-brew-cask-install chromium
+# brew-cask-install chromedriver
+# brew-cask-install chromium
 # brew-cask-install coconutbattery
 brew-cask-install daisydisk
 brew-cask-install discord
