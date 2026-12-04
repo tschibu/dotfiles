@@ -97,6 +97,7 @@ brew-install wget
 brew-install yamllint
 brew-install yq
 brew-install zsh
+brew-install zsh-syntax-highlighting
 
 # programming languages and frameworks
 brew-install go
