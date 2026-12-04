@@ -72,24 +72,17 @@ export HOMEBREW_NO_INSTALL_CLEANUP=1
 # tools (cli tools)
 brew-install ansible
 brew-install argocd
-brew-install awscli
-brew-install bat
-brew-install derailed/k9s/k9s
 brew-install dos2unix
 brew-install ffmpeg
-brew-install fzf
 brew-install git
 brew-install glab
 brew-install helm
 brew-install htop
-brew-install jenv
 brew-install jq
 brew-install kubectl
 brew-install kubeseal
 brew-install kustomize
 brew-install lua
-# brew-install minikube
-brew-install neovim
 brew-install nmap
 brew-install node
 brew-install openshift-cli
@@ -97,11 +90,8 @@ brew-install pinentry-mac
 brew-install pre-commit
 brew-install skopeo
 brew-install telnet
-brew-install tldr
 brew-install tmux
 brew-install tree
-brew-install trivy
-brew-install vim
 brew-install watch
 brew-install wget
 brew-install yamllint
@@ -111,73 +101,41 @@ brew-install zsh
 # programming languages and frameworks
 brew-install go
 
-#
+
 # brew-cask-install <formula>
-#
-brew-cask-install apache-directory-studio
 brew-cask-install appcleaner
-brew-cask-install arc
 brew-cask-install boop
 brew-cask-install brave-browser
-brew-cask-install bruno
-# brew-cask-install chromedriver
-# brew-cask-install chromium
-# brew-cask-install coconutbattery
-brew-cask-install daisydisk
-brew-cask-install discord
-brew-cask-install firefox
-# brew-cask-install brave-browser # optionally
-brew-cask-install google-earth-pro
 brew-cask-install github-copilot-app
+brew-cask-install google-earth-pro
 brew-cask-install iterm2
 brew-cask-install itsycal
 brew-cask-install jabra-direct
-brew-cask-install jetbrains-toolbox
 brew-cask-install karabiner-elements
 brew-cask-install keepassxc
 brew-cask-install keystore-explorer
 brew-cask-install kiro
-# brew-cask-install kiro-cli # via curl -fsSL https://cli.kiro.dev/install | bash
 brew-cask-install miro
-brew-cask-install openvpn-connect
 brew-cask-install pdf-expert
 brew-cask-install podman-desktop
-brew-cask-install postman
-brew-cask-install rar
 brew-cask-install raycast
 brew-cask-install signal
-brew-cask-install slack
-brew-cask-install windows-app
-# brew-cask-install snagit
 brew-cask-install sonos
 brew-cask-install spotify
 brew-cask-install teamviewer
 brew-cask-install telegram
 brew-cask-install the-unarchiver
-brew-cask-install threema
 brew-cask-install tuxera-ntfs
 brew-cask-install visual-studio-code
 brew-cask-install vlc
 brew-cask-install webex
 brew-cask-install whatsapp
-brew-cask-install wireshark
-brew-cask-install zoom
+brew-cask-install windows-app
 
 # kpt
 brew tap kptdev/kpt https://github.com/kptdev/kpt.git
 brew-install kpt
 
-# nerd font
-# brew install --cask font-hack-nerd-font
-
 # 🦙 Alpaca Proxy
 brew tap samuong/alpaca
 brew install samuong/alpaca/alpaca
-
-# add lazygit
-brew install jesseduffield/lazygit/lazygit
-brew install lazygit
-
-# add terraform
-brew tap hashicorp/tap
-brew install hashicorp/tap/terraform
