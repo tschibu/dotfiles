@@ -130,6 +130,7 @@ brew-cask-install visual-studio-code
 brew-cask-install vlc
 brew-cask-install webex
 brew-cask-install whatsapp
+brew-cask-install wifiman
 brew-cask-install windows-app
 
 # kpt
